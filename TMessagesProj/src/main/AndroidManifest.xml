@@ -165,10 +165,10 @@
 
         <activity-alias
             android:enabled="false"
-            android:name="org.telegram.messenger.FreezgramWhiteIcon"
+            android:name="org.telegram.messenger.PhoenixWhiteIcon"
             android:targetActivity="org.telegram.ui.LaunchActivity"
-            android:icon="@mipmap/ic_launcher_freezgram_white"
-            android:roundIcon="@mipmap/ic_launcher_freezgram_white_round"
+            android:icon="@mipmap/ic_launcher_phoenix_white"
+            android:roundIcon="@mipmap/ic_launcher_phoenix_white_round"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -180,10 +180,10 @@
 
         <activity-alias
             android:enabled="false"
-            android:name="org.telegram.messenger.FreezgramMonoDarkIcon"
+            android:name="org.telegram.messenger.PhoenixMonoDarkIcon"
             android:targetActivity="org.telegram.ui.LaunchActivity"
-            android:icon="@mipmap/ic_launcher_freezgram_mono_dark"
-            android:roundIcon="@mipmap/ic_launcher_freezgram_mono_dark_round"
+            android:icon="@mipmap/ic_launcher_phoenix_mono_dark"
+            android:roundIcon="@mipmap/ic_launcher_phoenix_mono_dark_round"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
