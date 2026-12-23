@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Строки фич, перенесённых из exteraGram. -->
 <resources>
-    <string name="OpenExtera" translatable="false">Freezgram</string>
-    <string name="OpenExteraInfo">Freezgram is a fork of exteraless.</string>
+    <string name="OpenExtera" translatable="false">Phoenix</string>
+    <string name="OpenExteraInfo">Phoenix is a fork of exteraless.</string>
 
 
     <string name="OpenExteraChats">Chats</string>
@@ -26,7 +26,7 @@
     <string name="QrWifiUnknownNetwork">Network name is missing from the code</string>
     <string name="QrLoginHint">This code logs into an account. Use Settings → Devices → Link Desktop Device — that screen checks the code and protects your account.</string>
     <string name="QrLoginConfirm">This code signs a new device into your account. Allow only if you are logging in on your own device.</string>
-    <string name="AppIconExteraless" translatable="false">Freezgram</string>
+    <string name="AppIconExteraless" translatable="false">Phoenix</string>
     <string name="AppIconBlueprint" translatable="false">Blueprint</string>
     <string name="AppIconRed" translatable="false">Red</string>
     <string name="AppIconNya" translatable="false">Nya</string>
@@ -56,7 +56,7 @@
     <string name="AppIconInfoPremium"><!-- сюда подпись --></string>
     <string name="AppIconInfoTurbo"><!-- сюда подпись --></string>
     <string name="AppIconInfoNox"><!-- сюда подпись --></string>
-    <string name="OpenExteraPreferences">Freezgram Preferences</string>
+    <string name="OpenExteraPreferences">Phoenix Preferences</string>
     <string name="OpenExteraDesignSection">Design</string>
     <string name="OpenExteraDesigner">Icons and design</string>
     <string name="OpenExteraDesignStudio">Design studio</string>
@@ -94,75 +94,75 @@
     <string name="OEProfileJoinedChannel">You subscribed to **%1$s** on %2$s</string>
     <string name="OEProfileChatCreated">**%1$s** was created on %2$s</string>
     <string name="OEProfileJoinDateUnknown">Join date is unavailable</string>
-    <string name="FreezgramForkInfo">Freezgram is a fork of exteraless.</string>
-    <string name="FreezgramUpstream">Original project</string>
-    <string name="AppIconFreezgramWhite">Freezgram · Mono Light</string>
-    <string name="AppIconFreezgramMonoDark">Freezgram · Mono Dark</string>
-    <string name="FreezgramBadgeMember">Freezgram community member</string>
-    <string name="FreezgramIosLiquidGlassNavigation">Liquid Glass navigation bar</string>
-    <string name="FreezgramIosLiquidGlassNavigationInfo">Refracted backdrop with translucent edges. Requires Android 13+ and enabled blur. Uses frosted glass on older Android versions or while power saving is active.</string>
-    <string name="FreezgramBadgeChannel">Freezgram community channel</string>
-    <string name="FreezgramBadgeLocalInfo">Community badge. Visible only in Freezgram.</string>
-    <string name="FreezgramPanelSettings">Navigation panel</string>
-    <string name="FreezgramPanelSettingsInfo">Style, width, bottom gap and contacts</string>
-    <string name="FreezgramPanelBlur">Background blur</string>
-    <string name="FreezgramPanelIntensity">Refraction intensity</string>
-    <string name="FreezgramPanelTransparency">Fill transparency</string>
-    <string name="FreezgramIosChatHeaderOpacity">Chat header pill opacity</string>
-    <string name="FreezgramPanelReset">Reset appearance</string>
-    <string name="FreezgramPanelPreviewInfo">Used when Liquid Glass is enabled. Sample content. Changes apply to the panel when you return. Liquid Glass needs Android 13+, blur enabled and power saving off.</string>
-    <string name="FreezgramPanelWidth">Panel width</string>
-    <string name="FreezgramPanelLift">Distance from bottom</string>
-    <string name="FreezgramSharedGlassSettings">Liquid Glass settings</string>
-    <string name="FreezgramSharedGlassSettingsInfo">Shared appearance for navigation, chat header and input</string>
-    <string name="FreezgramComposerSettings">Input panel</string>
-    <string name="FreezgramComposerSettingsInfo">Configure</string>
-    <string name="FreezgramSharedGlassPreviewInfo">Sample header, input and navigation. Blur, refraction and fill transparency apply to all enabled glass panels. Requires Android 13+, blur and inactive power saving.</string>
-    <string name="FreezgramComposerPreviewInfo">iOS text and emoji insets are fixed at 16dp. The slider lifts the whole panel above the bottom edge or keyboard. Glass appearance is in iOS Design → Liquid Glass.</string>
-    <string name="FreezgramGlassEnhanceColors">Enhance colors</string>
-    <string name="FreezgramFoldersGlass">Chat folders: Liquid Glass</string>
-    <string name="FreezgramComposerSideInset">Side inset</string>
-    <string name="FreezgramGlassWallpaperDim">Apply wallpaper dimming</string>
-    <string name="FreezgramSmallElementsGlass">Other small elements</string>
-    <string name="FreezgramSmallElementsInfo">Dates, service messages, in-app notices, menus, bot buttons, sharing and side controls with counters.</string>
-    <string name="FreezgramAttachmentPanelsGlass">Attachment menu panels</string>
-    <string name="FreezgramAttachmentPanelsGlassInfo">The bottom selector and caption field when choosing attachments.</string>
-    <string name="FreezgramComposerContentInset">Text and emoji edge inset</string>
-    <string name="FreezgramDialogsHeaderGlass">Chat list header</string>
-    <string name="FreezgramGlassMenuDividers">Dividers in glass panels</string>
-    <string name="FreezgramGlassDividerWeight">Line thickness</string>
-    <string name="FreezgramGlassDividerOpacity">Line opacity</string>
-    <string name="FreezgramGlassDividerInset">Side inset</string>
-    <string name="FreezgramSnowStyle">Snow appearance</string>
-    <string name="FreezgramSnowStyleFlakes">Snowflakes</string>
-    <string name="FreezgramSnowStyleDots">Dots</string>
-    <string name="FreezgramChatHeaderGlassDim">Darken chat header glass</string>
-    <string name="FreezgramGiftCardsGlass">Gift cards in chats</string>
-    <string name="FreezgramTransitionStyle">Screen transitions</string>
-    <string name="FreezgramTransitionStandard">Standard</string>
-    <string name="FreezgramTransitionSmooth">Freezgram (smooth)</string>
-    <string name="FreezgramGiftGlassSettings">Gifts</string>
-    <string name="FreezgramGiftGlassInfo">Choose a background for gift cards in chats and both previews. Glass has independent blur, intensity and transparency. Soft gradient is an opaque theme-colored finish. Collectible gifts retain their own backdrop colors.</string>
-    <string name="FreezgramGiftCardStyle">Card background</string>
-    <string name="FreezgramGiftCardOrdinary">Ordinary</string>
-    <string name="FreezgramGiftCardGlass">Glass</string>
-    <string name="FreezgramGiftCardSoft">Soft gradient</string>
-    <string name="FreezgramGiftPreviewUnavailable">Gift preview will appear when Telegram’s gift catalog is available.</string>
-    <string name="FreezgramGiftOpacity">Opacity</string>
-    <string name="FreezgramGiftGradientStrength">Gradient color intensity</string>
-    <string name="FreezgramGiftGradientAngle">Gradient direction</string>
-    <string name="FreezgramGiftGradientOutline">Outline intensity</string>
-    <string name="FreezgramGiftCorners">Card corner radius</string>
-    <string name="FreezgramMessageSurfaces">Messages</string>
-    <string name="FreezgramIncomingSurface">Incoming messages</string>
-    <string name="FreezgramOutgoingSurface">My messages</string>
-    <string name="FreezgramCommentsSurface">Comments button</string>
-    <string name="FreezgramMessageSurfaceStyle">Background style</string>
-    <string name="FreezgramMessageSurfacesInfo">Comments use the same background as their message. Same settings links my messages to incoming settings; disabling it restores my previous settings. The preview updates immediately. Glass needs Android 13+, chat blur and power saver off. Album backgrounds keep their original layout.</string>
-    <string name="FreezgramCommentsPreview">Channel post with comments</string>
-    <string name="FreezgramSameMessageSurfaces">Same settings</string>
-    <string name="FreezgramAllMessagesSurface">All messages</string>
-    <string name="FreezgramStarsWithdrawMinimum">From %1$s stars</string>
-    <string name="FreezgramStarsWithdrawAmount">Withdraw ⭐️%1$s</string>
-    <string name="FreezgramStarsWithdrawAmountRange">Enter %1$s–%2$s stars</string>
+    <string name="PhoenixForkInfo">Phoenix is a fork of exteraless.</string>
+    <string name="PhoenixUpstream">Original project</string>
+    <string name="AppIconPhoenixWhite">Phoenix · Mono Light</string>
+    <string name="AppIconPhoenixMonoDark">Phoenix · Mono Dark</string>
+    <string name="PhoenixBadgeMember">Phoenix community member</string>
+    <string name="PhoenixIosLiquidGlassNavigation">Liquid Glass navigation bar</string>
+    <string name="PhoenixIosLiquidGlassNavigationInfo">Refracted backdrop with translucent edges. Requires Android 13+ and enabled blur. Uses frosted glass on older Android versions or while power saving is active.</string>
+    <string name="PhoenixBadgeChannel">Phoenix community channel</string>
+    <string name="PhoenixBadgeLocalInfo">Community badge. Visible only in Phoenix.</string>
+    <string name="PhoenixPanelSettings">Navigation panel</string>
+    <string name="PhoenixPanelSettingsInfo">Style, width, bottom gap and contacts</string>
+    <string name="PhoenixPanelBlur">Background blur</string>
+    <string name="PhoenixPanelIntensity">Refraction intensity</string>
+    <string name="PhoenixPanelTransparency">Fill transparency</string>
+    <string name="PhoenixIosChatHeaderOpacity">Chat header pill opacity</string>
+    <string name="PhoenixPanelReset">Reset appearance</string>
+    <string name="PhoenixPanelPreviewInfo">Used when Liquid Glass is enabled. Sample content. Changes apply to the panel when you return. Liquid Glass needs Android 13+, blur enabled and power saving off.</string>
+    <string name="PhoenixPanelWidth">Panel width</string>
+    <string name="PhoenixPanelLift">Distance from bottom</string>
+    <string name="PhoenixSharedGlassSettings">Liquid Glass settings</string>
+    <string name="PhoenixSharedGlassSettingsInfo">Shared appearance for navigation, chat header and input</string>
+    <string name="PhoenixComposerSettings">Input panel</string>
+    <string name="PhoenixComposerSettingsInfo">Configure</string>
+    <string name="PhoenixSharedGlassPreviewInfo">Sample header, input and navigation. Blur, refraction and fill transparency apply to all enabled glass panels. Requires Android 13+, blur and inactive power saving.</string>
+    <string name="PhoenixComposerPreviewInfo">iOS text and emoji insets are fixed at 16dp. The slider lifts the whole panel above the bottom edge or keyboard. Glass appearance is in iOS Design → Liquid Glass.</string>
+    <string name="PhoenixGlassEnhanceColors">Enhance colors</string>
+    <string name="PhoenixFoldersGlass">Chat folders: Liquid Glass</string>
+    <string name="PhoenixComposerSideInset">Side inset</string>
+    <string name="PhoenixGlassWallpaperDim">Apply wallpaper dimming</string>
+    <string name="PhoenixSmallElementsGlass">Other small elements</string>
+    <string name="PhoenixSmallElementsInfo">Dates, service messages, in-app notices, menus, bot buttons, sharing and side controls with counters.</string>
+    <string name="PhoenixAttachmentPanelsGlass">Attachment menu panels</string>
+    <string name="PhoenixAttachmentPanelsGlassInfo">The bottom selector and caption field when choosing attachments.</string>
+    <string name="PhoenixComposerContentInset">Text and emoji edge inset</string>
+    <string name="PhoenixDialogsHeaderGlass">Chat list header</string>
+    <string name="PhoenixGlassMenuDividers">Dividers in glass panels</string>
+    <string name="PhoenixGlassDividerWeight">Line thickness</string>
+    <string name="PhoenixGlassDividerOpacity">Line opacity</string>
+    <string name="PhoenixGlassDividerInset">Side inset</string>
+    <string name="PhoenixSnowStyle">Snow appearance</string>
+    <string name="PhoenixSnowStyleFlakes">Snowflakes</string>
+    <string name="PhoenixSnowStyleDots">Dots</string>
+    <string name="PhoenixChatHeaderGlassDim">Darken chat header glass</string>
+    <string name="PhoenixGiftCardsGlass">Gift cards in chats</string>
+    <string name="PhoenixTransitionStyle">Screen transitions</string>
+    <string name="PhoenixTransitionStandard">Standard</string>
+    <string name="PhoenixTransitionSmooth">Phoenix (smooth)</string>
+    <string name="PhoenixGiftGlassSettings">Gifts</string>
+    <string name="PhoenixGiftGlassInfo">Choose a background for gift cards in chats and both previews. Glass has independent blur, intensity and transparency. Soft gradient is an opaque theme-colored finish. Collectible gifts retain their own backdrop colors.</string>
+    <string name="PhoenixGiftCardStyle">Card background</string>
+    <string name="PhoenixGiftCardOrdinary">Ordinary</string>
+    <string name="PhoenixGiftCardGlass">Glass</string>
+    <string name="PhoenixGiftCardSoft">Soft gradient</string>
+    <string name="PhoenixGiftPreviewUnavailable">Gift preview will appear when Telegram’s gift catalog is available.</string>
+    <string name="PhoenixGiftOpacity">Opacity</string>
+    <string name="PhoenixGiftGradientStrength">Gradient color intensity</string>
+    <string name="PhoenixGiftGradientAngle">Gradient direction</string>
+    <string name="PhoenixGiftGradientOutline">Outline intensity</string>
+    <string name="PhoenixGiftCorners">Card corner radius</string>
+    <string name="PhoenixMessageSurfaces">Messages</string>
+    <string name="PhoenixIncomingSurface">Incoming messages</string>
+    <string name="PhoenixOutgoingSurface">My messages</string>
+    <string name="PhoenixCommentsSurface">Comments button</string>
+    <string name="PhoenixMessageSurfaceStyle">Background style</string>
+    <string name="PhoenixMessageSurfacesInfo">Comments use the same background as their message. Same settings links my messages to incoming settings; disabling it restores my previous settings. The preview updates immediately. Glass needs Android 13+, chat blur and power saver off. Album backgrounds keep their original layout.</string>
+    <string name="PhoenixCommentsPreview">Channel post with comments</string>
+    <string name="PhoenixSameMessageSurfaces">Same settings</string>
+    <string name="PhoenixAllMessagesSurface">All messages</string>
+    <string name="PhoenixStarsWithdrawMinimum">From %1$s stars</string>
+    <string name="PhoenixStarsWithdrawAmount">Withdraw ⭐️%1$s</string>
+    <string name="PhoenixStarsWithdrawAmountRange">Enter %1$s–%2$s stars</string>
 </resources>
