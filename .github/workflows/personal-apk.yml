@@ -3,7 +3,7 @@ Name: Personal release APK
 on:
   push:
     branches:
-      - phoenix
+      - freezgram
   workflow_dispatch:
 
 permissions:
@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   build:
-    if: github.repository == 'cneqq/phoenix'
+    if: github.repository == 'cneqq/freezgram'
     name: Release APK
     runs-on: ubuntu-24.04
     timeout-minutes: 120
@@ -27,8 +27,8 @@ jobs:
     env:
       NATIVE_TARGET: ${{ matrix.abi }}
       PERSONAL_BUILD_ID: personal
-      PERSONAL_APPLICATION_ID: com.phoenix.app
-      PERSONAL_BUILD_LABEL: Phoenix
+      PERSONAL_APPLICATION_ID: com.freezgram.app
+      PERSONAL_BUILD_LABEL: Freezgram
       OPTIMIZATION_MODE: release
       CCACHE_DIR: ${{ github.workspace }}/.ccache
       CCACHE_MAXSIZE: 2G
@@ -49,9 +49,9 @@ jobs:
           api_id = os.environ.get('API_ID', '')
           api_hash = os.environ.get('API_HASH', '')
           if not re.fullmatch(r'[1-9][0-9]{0,9}', api_id) or int(api_id) > 2147483647:
-              raise SystemExit('Missing or invalid API_ID. Add it at Settings > Secrets and variables > Actions in cneqq/phoenix.')
+              raise SystemExit('Missing or invalid API_ID. Add it at Settings > Secrets and variables > Actions in cneqq/freezgram.')
           if not re.fullmatch(r'[0-9a-fA-F]{32}', api_hash):
-              raise SystemExit('Missing or invalid API_HASH. Add it at Settings > Secrets and variables > Actions in cneqq/phoenix.')
+              raise SystemExit('Missing or invalid API_HASH. Add it at Settings > Secrets and variables > Actions in cneqq/freezgram.')
           for name in ('RELEASE_KEYSTORE', 'KEYSTORE_PASS'):
               if not os.environ.get(name):
                   raise SystemExit('Missing signing Secret: ' + name + '. See docs/PERSONAL_BUILD.md. Temporary signing is disabled.')
@@ -249,7 +249,7 @@ jobs:
           manifest = subprocess.check_output([str(tools / 'aapt2'), 'dump', 'badging', str(apks[0])], text=True)
           if f"versionName='{version_name}'" not in manifest:
               raise SystemExit('APK version name does not match gradle.properties.')
-          apk = Path('artifact') / f'Phoenix-{version_name}.apk'
+          apk = Path('artifact') / f'FreezGram-{version_name}.apk'
           shutil.copyfile(apks[0], apk)
           configurations = subprocess.check_output([str(tools / 'aapt2'), 'dump', 'configurations', str(apk)], text=True).splitlines()
           for locale in ('ru-rRU', 'uk-rUA'):
@@ -271,7 +271,7 @@ jobs:
                                   if not re.search(r'^\s*\(ru-rRU\)\s+"[^"\n]+"', strings[label], re.MULTILINE)]
           if untranslated_labels:
               raise SystemExit('Bundled Russian translator labels were stripped: ' + ', '.join(untranslated_labels))
-          expected_package = 'com.phoenix.app'
+          expected_package = 'com.freezgram.app'
           if f"package: name='{expected_package}'" not in manifest:
               raise SystemExit('APK does not use the stable personal package.')
           if os.environ['PERSONAL_BUILD_LABEL'] not in manifest:
@@ -314,7 +314,7 @@ jobs:
               'firebase': False,
               'api_source': 'personal', 'version_code': int(os.environ['PERSONAL_VERSION_CODE']),
               'version_name': version_name, 'telegram_version': versions['APP_VERSION_NAME'],
-              'phoenix_version': versions['FREEZGRAM_VERSION'], 'apk': apk.name,
+              'freezgram_version': versions['FREEZGRAM_VERSION'], 'apk': apk.name,
               'signer_sha256': signer_sha256, 'personal_signing': True, 'sha256': checksum}, indent=2))
           with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
               f.write(f'version_name={version_name}\n')
@@ -331,7 +331,7 @@ jobs:
       - name: Upload APK only
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
-          name: Phoenix-${{ steps.verify_apk.outputs.version_name }}-${{ github.run_attempt }}
+          name: FreezGram-${{ steps.verify_apk.outputs.version_name }}-${{ github.run_attempt }}
           path: artifact/
           if-no-files-found: error
           retention-days: 3
