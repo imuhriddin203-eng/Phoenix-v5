@@ -71,7 +71,7 @@
     <string name="OEGeneralImportEtgDone">Settings imported: %1$d</string>
     <string name="OEGeneralResetSettings">Reset Settings</string>
     <string name="OEGeneralResetSettingsInfo">All settings will be reset to their default values, and the app will restart.</string>
-    <string name="OEGeneralResetSettingsDone">Freezgram preferences have been reset.</string>
+    <string name="OEGeneralResetSettingsDone">Phoenix preferences have been reset.</string>
     <string name="OEGeneralDeleteAccount">Delete Account</string>
     <string name="DeepLFormalityDefault">Tone: as it comes</string>
     <string name="DeepLFormalityInformal">Tone: informal</string>
@@ -106,7 +106,7 @@
     <string name="OEGeneralMapProvider">Map provider</string>
     <string name="OEGeneralMapPreview">Location previews</string>
     <string name="OEGeneralMapDriftingFix">Fix map drifting</string>
-    <string name="OECrashTitle">Freezgram crashed</string>
+    <string name="OECrashTitle">Phoenix crashed</string>
     <string name="OEGeneralNetworkHeader">Network</string>
     <string name="OEGeneralDnsOverHttps" translatable="false">DNS over HTTPS</string>
     <string name="OEPrivacyFalseBottom">False Bottom</string>
